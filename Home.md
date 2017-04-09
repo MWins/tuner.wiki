@@ -8,9 +8,7 @@ What's the point? It isn't going to be a Static Site Generator, it's a page cust
 
 Course I'd probably skip all of that and dig up a page I wrote years ago for customizing elements on a page. It was in plain javascript and IIRC it was a few hours of  work using plain javascript. If I were to tackle it today, would be some major changes in how it's structured. I'd start by identifying page wide options versus single element options and the options would be defined in JSON. 
 
-\* edit : Problem area will be saving the configuration. Could use local storage but will still have to write it so that data could be loaded.
-
-\* edit 2 ( had 5 minutes while the truck warms up) -
+ Problem area will be saving the configuration. Could use local storage but will still have to write it so that data could be loaded.
 
 Determine the base style and if multiple options exist for this base style. Elected to call this a '**theme**' for the page. Could be as simple as light,dark. Could just be assumed which is obviously the easier route for the developer. Theme sets the base for the entire page and would include obvious color choices, typography etc. 
 
